@@ -1,4 +1,4 @@
-module linker-keeper
+module keeper
 
 go 1.24.1
 
